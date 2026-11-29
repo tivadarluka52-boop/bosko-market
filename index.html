@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Store — BOSKO MARKET</title>
-  <meta name="description" content="Bosko Market store — browse products and open Rob Run." />
+  <title>BOSKO MARKET</title>
+  <meta name="description" content="Bosko Market — browse products and open Rob Run." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="page-store">
+  <div class="atmosphere" aria-hidden="true"></div>
+
   <nav class="top-nav" aria-label="Primary">
     <a class="store-link" href="index.html" aria-current="page">
       <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -27,19 +29,28 @@
   </nav>
 
   <main class="store-page">
-    <header class="store-header">
-      <h1 class="store-title">
-        <span class="store-title-icon" aria-hidden="true">◎</span>
-        Store Products
+    <header class="store-hero">
+      <p class="store-kicker anim-1">Welcome</p>
+      <h1 class="brand store-brand anim-2">
+        <span class="brand-main">BOSKO</span>
+        <span class="brand-accent">MARKET</span>
       </h1>
-      <span class="product-count">1 PRODUCT</span>
+      <p class="store-lead anim-3">One product. Clear licenses. Discord delivery.</p>
     </header>
 
-    <section class="catalog catalog-single" aria-label="Store products">
+    <section class="catalog catalog-single anim-4" aria-label="Store products">
+      <div class="store-section-bar">
+        <h2 class="store-section-title">Store Products</h2>
+        <span class="product-count">1 PRODUCT</span>
+      </div>
+
       <a class="catalog-card product-tile is-active" href="rob-run.html">
-        <span class="product-tile-brand">BOSKO MARKET</span>
-        <span class="product-tile-name">ROB RUN</span>
-        <span class="product-tile-copy">License options · Discord delivery</span>
+        <div class="product-tile-copy-wrap">
+          <span class="product-tile-brand">BOSKO MARKET</span>
+          <span class="product-tile-name">ROB RUN</span>
+          <span class="product-tile-copy">License options · Discord delivery</span>
+          <span class="product-tile-cta">Open product →</span>
+        </div>
         <img class="product-tile-art" src="assets/bosko-product-hero.png" alt="" />
       </a>
     </section>
