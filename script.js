@@ -2,6 +2,8 @@
   const licenses = document.querySelectorAll(".license");
   const thumbs = document.querySelectorAll(".thumb");
   const hero = document.getElementById("hero-image");
+  const tile = document.querySelector(".product-tile");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   licenses.forEach((license) => {
     const input = license.querySelector('input[type="radio"]');
@@ -28,4 +30,18 @@
       });
     });
   });
+
+  if (tile && !reduceMotion) {
+    tile.addEventListener("pointermove", (event) => {
+      const rect = tile.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      tile.style.setProperty("--tilt-x", `${y * -4}deg`);
+      tile.style.setProperty("--tilt-y", `${x * 5}deg`);
+    });
+    tile.addEventListener("pointerleave", () => {
+      tile.style.setProperty("--tilt-x", "0deg");
+      tile.style.setProperty("--tilt-y", "0deg");
+    });
+  }
 })();
