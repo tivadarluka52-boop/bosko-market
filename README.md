@@ -1,6 +1,13 @@
 # BOSKO MARKET
 
-Static product page for Bosko Market licenses.
+Static store + product pages.
+
+## Pages
+
+- `index.html` — Store products catalog
+- `rob-run.html` — Rob Run license page
+
+Flow: **Store** → click **Rob Run** → product / pricing.
 
 ## Local preview
 
@@ -10,11 +17,11 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8765/`.
 
-## License options
+## Rob Run licenses
 
 - 3 Days — $5
 - 7 Days — $12
 - 1 Month — $25
 - Lifetime — $40
 
-Purchase flow is via Discord: https://discord.gg/eMggTK2bG
+Purchase via Discord: https://discord.gg/eMggTK2bG
