@@ -196,8 +196,14 @@ body::before {
   gap: 16px;
 }
 
-.catalog-single {
+.catalog-single,
+.catalog-stack {
   grid-template-columns: 1fr;
+}
+
+.product-tile-name-blank {
+  min-height: 1.05em;
+  opacity: 0;
 }
 
 .catalog-card {
