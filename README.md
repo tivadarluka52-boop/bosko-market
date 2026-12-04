@@ -24,4 +24,4 @@ Open `http://127.0.0.1:8765/`.
 - 1 Month — $25
 - Lifetime — $40
 
-Purchase via Discord: https://discord.com/invite/eMggTK2bG
+Purchase via Discord: https://discord.gg/4Jr9nfVTz
